@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://tenor.com/nvMw84vtJFn.gif" width="250" />
+  <img src="./cat-clapping-ai-cat-clapping.gif" width="250" />
 </p>
 
 <p align="center">
