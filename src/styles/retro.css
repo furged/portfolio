@@ -598,6 +598,7 @@ button,
 }
 
 .win-window {
+  scroll-margin-top: 60px;
   background-color: var(--win-bg);
   border-top: 2px solid var(--win-light);
   border-left: 2px solid var(--win-light);

@@ -83,6 +83,7 @@ export default function Window({
 
   return (
     <section
+      id={`win-${id}`}
       className={`win-window ${floating ? 'floating-desktop-win' : ''} ${
         isMinimized ? 'minimized' : ''
       } ${dragging ? 'dragging' : ''} ${className}`}

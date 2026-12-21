@@ -79,6 +79,13 @@ export default function App() {
         return next;
       });
       setActiveWindowId(id);
+
+      setTimeout(() => {
+        const el = document.getElementById(`win-${id}`);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }, 40);
     },
     [playOpen]
   );
