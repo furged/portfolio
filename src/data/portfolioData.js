@@ -167,7 +167,7 @@ export const SOCIALS = [
     id: 'linkedin',
     label: 'LinkedIn',
     handle: 'anushka-shakya-profile',
-    url: 'https://www.linkedin.com/in/anushka-shakya-profile',
+    url: 'https://www.linkedin.com/in/furged',
   },
   {
     id: 'huggingface',
