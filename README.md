@@ -4,5 +4,5 @@
 </p>
 
 <p align="center">
-  <a href="https://furged.vercel.app/)">furged.vercel.app</a>
+  <a href="https://furged.vercel.app/">furged.vercel.app</a>
 </p>
